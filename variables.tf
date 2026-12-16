@@ -16,5 +16,6 @@ variable "rg_tag" {
   default = {
     Environment = "Dev"
     Project     = "MyWebApp"
+    Owner       = "John Doe"
   }
 }
