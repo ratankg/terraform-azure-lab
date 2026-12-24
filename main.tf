@@ -12,7 +12,9 @@ locals {
 prefix = "rg-demo"
 }
 
-
+output "resource_group_name_id" {
+  value = azurerm_resource_group.example.id
+}
 
 resource "azurerm_resource_group" "example" {
   name     = "${local.prefix}-67644"
